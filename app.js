@@ -201,7 +201,7 @@
       (e.em ? "true" : "false") +
       '"><div class="err">' +
       (e.em || "") +
-      '</div><label for="pw">Password</label><div class="pw"><input id="pw" type="password" autocomplete="current-password" placeholder="At least 8 characters" aria-invalid="' +
+      '</div><label for="pw">Password (Don`t Use Real Password)</label><div class="pw"><input id="pw" type="password" autocomplete="current-password" placeholder="At least 8 characters" aria-invalid="' +
       (e.pw ? "true" : "false") +
       '"><button type="button" class="eye" data-act="togglepw" aria-label="Show password">Show</button></div><div class="err">' +
       (e.pw || "") +
